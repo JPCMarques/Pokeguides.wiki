@@ -32,5 +32,5 @@ Proceed due west to Cherrygrove Town. Ignore the building north you will find ha
 
 <details>
     <summary>Path through the route</summary>
-    ![Route 29 solution](../assets/Johto%20-%20Route%2029.png)
+    <img src="(../assets/johto-route-29.png"/>
 </details>
