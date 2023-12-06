@@ -1,3 +1,3 @@
-- [Home](./Home.md)
+- [Home](./Home)
 - Generation 2
-  - [Pokémon Crystal](./Pokémon-Crystal.md)
+  - [Pokémon Crystal](./Pokémon-Crystal)
