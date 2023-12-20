@@ -1,3 +1,6 @@
 - [Home](./Home)
 - Generation 2
   - [Pokémon Crystal](./Pokémon-Crystal)
+- Generation 8
+  - [Pokémon Legends: Arceus](./Pokémon-Legends-Arceus)
+    - [Quests](./Pokémon-Legends-Arceus---Quests)

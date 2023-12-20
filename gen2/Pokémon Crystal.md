@@ -28,9 +28,23 @@ Talk to the professor, who will ask you to deliver a message to Mr. Pokémon, an
 
   Really strong option for the whole game, is a good option for most matchups, same as Cyndaquil
 
-Proceed due west to Cherrygrove Town. Ignore the building north you will find halfway through the route, this leads to an area we don't really benefit from right now (unless you desperately want a Geodude).
+Proceed due west to Cherrygrove Town. Ignore the building to the north you will find halfway through the route, this leads to an area we don't really benefit from right now (unless you desperately want a Geodude).
 
 <details>
-    <summary>Path through the route</summary>
+    <summary>Optimal path through the route</summary>
     <img src="https://github.com/JPCMarques/Pokeguides/blob/main/assets/johto-route-29.png"/>
 </details>
+
+Once you arrive at Cherrygrove, talk to the old man right at the entrance of town, he will give you a quick tour and the map PokéGear. *If you know Johto fairly well, feel free to skip this.*.
+
+Rest your mons at the PokeCenter and head north, sticking to the eastern side to reach Mr. Pokémon's house.
+
+<details>
+    <summary>Optimal path through the route</summary>
+    <img src="https://github.com/JPCMarques/Pokeguides/blob/main/assets/johto-route-30-mr-pokemon.png"/>
+</details>
+
+Get the Mystery egg from him, and the Pokedex from Prof. Oak, and go back to Cherrygrove Town. You can skip some grass encounters if you follow the road - white path - south. 
+
+**DO NOT** get on the path back to the starting area, as there is a rival fight once you enter the route. First, heal your mons, and *then* enter the route.
+
