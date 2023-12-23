@@ -1,0 +1,16 @@
+== Tasks
+
+[cols="^.^1,^.^4,^.^,^.^,^.^,^.^,^.^"]
+|===
+| Levels granted | Task 5+| Requirements 
+| 2 | Number caught | 1 | 3 | 6 | 12 | 25 
+| 1 | Number of light specimens caught | 1 | 2 | 3 | 4 | 5 
+| 1 | Number you've caught without being spotted | 1 | 2 | 4 | 6 | 10 
+| 1 | Number defeated | 1 | 3 | 6 | 12 | 25 
+| 1 | Times you've seen it use Poison Sting | 1 | 3 | 6 | 12 | 25 
+| 2 | Number you've evolved |  |  | 1 | 2 | 3
+|===
+
+== Recommendations for level 10
+
+Catching 6 without being spotted guarantees level 10.

@@ -1,4 +1,26 @@
-Here you can find my recommendations for each Pokémon's tasks, ordered by their dex number.
+Here you can find my recommendations for each Pokémon's tasks, ordered by their dex number, as well as general tips.
+
+## General tips
+
+### Times you've seen it use X move 
+
+Both your moves and the opponent's moves count for this. So, the most efficient way to do this is to use the task Pokémon in a fight against another of the same species, to shorten the time these tasks take.
+
+This method also allows you to progress with "Number defeated" tasks at the same time.
+
+One egregious example of this is Magikarp's task to see it use Splash 100 times. If you pit a Magikarp against another one, and their level is low enough, they will both be spamming Splash and neither will damage each other, drastically reducing the time needed to complete the task.
+
+### Number you've evolved
+
+Save these tasks for either your core team members, or for when you unlock late game (higher level) areas, as experience points will come by faster then.
+
+### Number you've caught without being spotted 
+
+Easiest way to do this is to throw bait that the Pokémon likes (I just use Oran Berries, they're easy to come by and every mon likes them) in a way that the Pokémon looks away from you, then wait for it to try to feed on it.
+
+This ensures that you have two catch bonuses: backstroke and feeding, drastically raising your catching chance, and since the mon is facing away from you, it will count towards the task. 
+
+## Pokémon
 
 - [007 - Oshawott](./PLA007---Oshawott)
 - [010 - Bidoof](./PLA010---Bidoof)
