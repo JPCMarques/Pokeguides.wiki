@@ -1,4 +1,4 @@
 Here you can find my recommendations for each Pokémon's tasks, ordered by their dex number.
 
 - [007 - Oshawott](./PLA007---Oshawott)
-- [010 - Bidoof](./PLA007---Bidoof)
+- [010 - Bidoof](./PLA010---Bidoof)
