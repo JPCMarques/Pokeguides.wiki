@@ -1,5 +1,4 @@
-== Tasks
-
+. Full research task list
 [cols="^.^1,^.^4,^.^,^.^,^.^,^.^,^.^"]
 |===
 | Levels granted | Task 5+| Requirements 
