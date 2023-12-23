@@ -1,0 +1,17 @@
+== Tasks
+
+[cols="^.^1,^.^4,^.^,^.^,^.^,^.^,^.^"]
+|===
+| Levels granted | Task 5+| Requirements 
+| 2 | Number caught | 1 | 3 | 6 | 12 | 25
+| 1 | Number you've caught without being spotted | 1 | 2 | 5 | 10 | 20
+| 1 | Number defeated | 1 | 2 | 4 | 10 | 15
+| 1 | Number of different forms you've obtained |  |  |  |  | 2
+| 2 | Number you've evolved |  |  | 1 | 2 | 3
+|===
+
+== Recommendations for level 10
+
+1. Catch 5 without being spotted + 1.
+2. This should give you a total of 9 levels
+3. In all likelyhood, this will also give you the "different forms" task, as each form is 50% chance (male/female)

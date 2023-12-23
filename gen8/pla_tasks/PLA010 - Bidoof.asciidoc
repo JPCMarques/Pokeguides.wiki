@@ -6,9 +6,9 @@
 | 2 | Number caught | 1 | 3 | 6 | 12 | 25
 | 1 | Number of heavy specimens caught | 1 | 2 | 3 | 5 | 7
 | 1 | Number defeated | 1 | 2 | 4 | 10 | 15
-| 1 | Number of different forms obtained | 2 ||||
-| 2 | Number you've evolved | 1 ||||
-| 2 | Investigated the bidoof that bother the village | 1 ||||
+| 1 | Number of different forms obtained ||||| 2
+| 2 | Number you've evolved ||||| 1
+| 2 | Investigated the bidoof that bother the village ||||| 1
 |===
 
 == Recommendations for level 10
