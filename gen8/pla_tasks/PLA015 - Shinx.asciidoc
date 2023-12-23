@@ -14,6 +14,7 @@
 
 == Recommendations for level 10
 
-1. Catch 6
-2. This should give you 6 levels + 1 from the form task
-3. Use a caught Shinx against another Shinx, to get the Quick Attack + defeat tasks at once (at least 3 points, if you one-shot the other Shinx)
+1. Catch 3 (level 4)
+2. Use a caught Shinx against another Shinx, and spam Quick Attacks for the rest of the levels. 
++
+Both your and the opponent's attacks count towards this task.
