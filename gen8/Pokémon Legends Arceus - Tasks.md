@@ -20,6 +20,16 @@ Easiest way to do this is to throw bait that the Pokémon likes (I just use Oran
 
 This ensures that you have two catch bonuses: backstroke and feeding, drastically raising your catching chance, and since the mon is facing away from you, it will count towards the task. 
 
+### Times you've given it food
+
+There are 3 ways to make this more efficient:
+
+If the mon needs to be caught without getting spotted, using food to lure it away, waiting for it to start feeding and then catching it will count towards 3 tasks (catching, catching without getting spotted and feeding it).
+
+If the mon requires you to feed it more than catching it, throw food next to it 3-4 times and then catch it - you will notice that, after a certain amount of food, it will be "full" and won't try to eat anymore.
+
+If the mon spawns in a group, then keep throwing food next to the group, some mon that is **not** full will go for it. As soon as the mon starts feeding, immediately throw another food item and repeat until no mon tries to feed.
+
 ## Pokémon
 
 - [007 - Oshawott](./PLA007---Oshawott)
