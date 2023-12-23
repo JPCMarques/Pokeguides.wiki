@@ -1,0 +1,22 @@
+== Tasks
+
+[cols="^.^1,^.^4,^.^,^.^,^.^,^.^,^.^"]
+|===
+| Levels granted | Task 5+| Requirements 
+| 2 | Number caught | 1 | 2 | 3 | 4 | 5
+| 2 |Times you have seen it use Aqua Jet | 1 | 2 | 4 | 10 | 15
+| 1 | Times you have seen it use Water Pulse | 1 | 2 | 4 | 10 | 15 
+| 1 | Times you have seen it use Slash | 1 | 2 | 4 | 10 | 15 
+| 1 | Times you have seen it use a strong style move | 1 | 2 | 4 | 10 | 15 
+| 1 | Times you have seen it use an agile style move | 1 | 2 | 4 | 10 | 15 
+| 2 | Number you've evolved | 1 ||||
+|===
+
+== Recommendations for level 10
+
+If Oshawott is your starter, then you won't likely be going for the catching tasks. So, the fastest way to get level 10 is:
+
+* Number caught 1 (automatically)
+* Use Aqua Jet 10 times 
+
+If it is *not* your starter, then Oshawott is only available from massive mass outbreaks and space-time distortions in Alabaster Icelands. The absolute easiest level 10 is to just catch 5 of these.

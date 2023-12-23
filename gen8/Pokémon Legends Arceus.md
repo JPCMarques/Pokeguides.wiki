@@ -16,7 +16,11 @@ Each entry has a level - 0 to 10 - and when all tasks for an entry are completed
 
 PLA provides the player complete freedom to tackle the research tasks from the get-go, and I don't believe I should dictate the pace at which you do so. Instead, this guide will include a section for each pokémon's tasks and which pokémon you can find in each area.
 
+For efficiency's sake, I highly recommend that, beyond your main combat Pokémon(s), you keep a set of pokémon you need to do combat tasks for, such as using a specific/agile/strong move, preferably of different types. Some pokémons have "defeat X times" or "defeat X times using Y type moves", so the bigger the variety of moves available, the better.
+
+Suppose you don't have any "defeat X times" available but still need to use moves for tasks. In that case, it's easiest to do so at the Obsidian Fieldlands (the first open area), as the pokémons are the weakest.
+
 ## Quests
 
-For the most part, PLA's quests are simple to follow and don't require a dedicated guide. For those that do, you can find them here.
+For the most part, PLA's quests are simple to follow and don't require a dedicated guide. For those that do, you can find them [here](./Pokémon-Legends-Arceus---Quests). This also applies to main quests; for 99% of cases, they are simply a case of "follow the map marker and do what it tells you to"
 
