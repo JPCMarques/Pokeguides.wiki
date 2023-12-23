@@ -1,0 +1,19 @@
+== Tasks
+
+[cols="^.^1,^.^4,^.^,^.^,^.^,^.^,^.^"]
+|===
+| Levels granted | Task 5+| Requirements 
+| 2 | Number caught | 1 | 3 | 6 | 12 | 25
+| 1 | Number defeated | 1 | 2 | 4 | 10 | 15
+| 1 | Number you've defeated with Ground-type moves | 1 | 2 | 4 | 6 | 10
+| 2 | Times you've seen it use Quick Attack | 1 | 3 | 6 | 12 | 25
+| 1 | Times you've seen it use Bite | 1 | 3 | 6 | 12 | 25
+| 1 | Number of different forms you've obtained |  |  |  |  | 2
+| 2 | Number you've evolved |  |  | 1 | 2 | 3
+|===
+
+== Recommendations for level 10
+
+1. Catch 6
+2. This should give you 6 levels + 1 from the form task
+3. Use a caught Shinx against another Shinx, to get the Quick Attack + defeat tasks at once (at least 3 points, if you one-shot the other Shinx)
