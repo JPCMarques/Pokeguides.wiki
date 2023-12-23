@@ -1,0 +1,23 @@
+== Tasks
+
+[cols="^.^1,^.^4,^.^,^.^,^.^,^.^,^.^"]
+|===
+| Levels granted | Task 5+| Requirements 
+| 2 | Number caught | 1 | 3 | 6 | 12 | 25
+| 1 | Number of heavy specimens caught | 1 | 2 | 3 | 5 | 7
+| 1 | Number defeated | 1 | 2 | 4 | 10 | 15
+| 1 | Number of different forms obtained | 2 ||||
+| 2 | Number you've evolved | 1 ||||
+| 2 | Investigated the bidoof that bother the village | 1 ||||
+|===
+
+== Recommendations for level 10
+
+The tasks for Bidoof lean heavily on the catching aspect of it. For maximum efficiency, I recommend:
+
+1. Catch 6 (should give you 6 levels)
+2. Catching the 6 should at the very least give you one heavy specimen, and the two different forms (male/female)
+3. Defeat 2 for the last 2 levels
+4. If you were unlucky with the catches, either defeat more, or spam pokeballs until you complete tasks 
+
+Note: the investigation task can also be used for easy levels, but this is from a side quest, which you may or may not want to do. This side quest can be started from the professor's bulletin board, and is numbered 8

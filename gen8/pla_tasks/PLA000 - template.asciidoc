@@ -1,0 +1,9 @@
+== Tasks
+
+[cols="^.^1,^.^4,^.^,^.^,^.^,^.^,^.^"]
+|===
+| Levels granted | Task 5+| Requirements 
+|  |  |  |  |  |  | 
+|===
+
+== Recommendations for level 10
